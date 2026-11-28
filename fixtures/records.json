@@ -1,0 +1,255 @@
+{
+  "verified_people": [
+    {
+      "id": "vp-1",
+      "issuer": "窗口登记",
+      "subject": "W-26",
+      "person": "a-71"
+    },
+    {
+      "id": "vp-2",
+      "issuer": "远端登记",
+      "subject": "R-12",
+      "person": "a-71"
+    },
+    {
+      "id": "vp-3",
+      "issuer": "远端登记",
+      "subject": "R-25",
+      "person": "a-14"
+    },
+    {
+      "id": "vp-4",
+      "issuer": "窗口登记",
+      "subject": "W-44",
+      "person": "a-32"
+    }
+  ],
+  "residents": [
+    {
+      "id": "h-7",
+      "label": "青禾住户"
+    },
+    {
+      "id": "h-8",
+      "label": "清露住户"
+    }
+  ],
+  "orders": [
+    {
+      "id": "od-1",
+      "kind": "mandate",
+      "residents": [
+        "h-7"
+      ],
+      "purposes": [
+        "progress",
+        "original"
+      ],
+      "representatives": [
+        "a-71",
+        "a-14"
+      ],
+      "quorum": 2,
+      "issued_at": "2031-06-01T09:00:00+08:00",
+      "ends": "2031-06-25T09:00:00+08:00",
+      "received_at": "2031-06-02T09:00:00+08:00",
+      "supersedes": null
+    },
+    {
+      "id": "od-2",
+      "kind": "mandate",
+      "residents": [
+        "h-8"
+      ],
+      "purposes": [
+        "progress",
+        "booking"
+      ],
+      "representatives": [
+        "a-71"
+      ],
+      "quorum": 1,
+      "issued_at": "2031-06-01T09:00:00+08:00",
+      "ends": "2031-06-25T09:00:00+08:00",
+      "received_at": "2031-06-01T09:00:00+08:00",
+      "supersedes": null
+    },
+    {
+      "id": "od-3",
+      "kind": "hold",
+      "residents": [
+        "h-7"
+      ],
+      "purposes": [
+        "original"
+      ],
+      "representatives": [],
+      "quorum": null,
+      "issued_at": "2031-06-08T10:00:00+08:00",
+      "ends": "2031-06-30T09:00:00+08:00",
+      "received_at": "2031-06-08T14:00:00+08:00",
+      "supersedes": null
+    },
+    {
+      "id": "od-4",
+      "kind": "lift",
+      "residents": [
+        "h-7"
+      ],
+      "purposes": [
+        "original"
+      ],
+      "representatives": [],
+      "quorum": null,
+      "issued_at": "2031-06-10T09:00:00+08:00",
+      "ends": "2031-06-30T09:00:00+08:00",
+      "received_at": "2031-06-10T09:00:00+08:00",
+      "supersedes": "od-3"
+    },
+    {
+      "id": "od-5",
+      "kind": "mandate",
+      "residents": [
+        "h-7"
+      ],
+      "purposes": [
+        "original"
+      ],
+      "representatives": [
+        "a-32"
+      ],
+      "quorum": 1,
+      "issued_at": "2031-06-10T09:00:00+08:00",
+      "ends": "2031-06-25T09:00:00+08:00",
+      "received_at": "2031-06-10T09:00:00+08:00",
+      "supersedes": "od-1"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-21",
+      "resident": "h-7",
+      "version": 1,
+      "category": "原始访查评估",
+      "custodian": "shelf-east"
+    },
+    {
+      "id": "doc-22",
+      "resident": "h-7",
+      "version": 3,
+      "category": "居家照料评估",
+      "custodian": "shelf-west"
+    },
+    {
+      "id": "doc-36",
+      "resident": "h-8",
+      "version": 1,
+      "category": "服务进度",
+      "custodian": "shelf-west"
+    }
+  ],
+  "applications": [
+    {
+      "id": "rq-64",
+      "resident": "h-7",
+      "purpose": "original",
+      "docs": [
+        "doc-21"
+      ],
+      "destination": "私密窗口",
+      "version": 1,
+      "submitted_at": "2031-06-08T09:20:00+08:00"
+    },
+    {
+      "id": "rq-65",
+      "resident": "h-7",
+      "purpose": "original",
+      "docs": [
+        "doc-22"
+      ],
+      "destination": "远程私信",
+      "version": 1,
+      "submitted_at": "2031-06-08T09:25:00+08:00"
+    },
+    {
+      "id": "rq-72",
+      "resident": "h-8",
+      "purpose": "progress",
+      "docs": [
+        "doc-36"
+      ],
+      "destination": "私密窗口",
+      "version": 1,
+      "submitted_at": "2031-06-08T13:00:00+08:00"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "yes-1",
+      "application": "rq-64",
+      "version": 1,
+      "check": "vp-1",
+      "destination": "私密窗口",
+      "given_at": "2031-06-08T09:32:00+08:00"
+    },
+    {
+      "id": "yes-2",
+      "application": "rq-64",
+      "version": 1,
+      "check": "vp-2",
+      "destination": "私密窗口",
+      "given_at": "2031-06-08T09:36:00+08:00"
+    },
+    {
+      "id": "yes-3",
+      "application": "rq-64",
+      "version": 1,
+      "check": "vp-3",
+      "destination": "私密窗口",
+      "given_at": "2031-06-08T09:43:00+08:00"
+    },
+    {
+      "id": "yes-4",
+      "application": "rq-65",
+      "version": 1,
+      "check": "vp-1",
+      "destination": "远程私信",
+      "given_at": "2031-06-08T09:50:00+08:00"
+    },
+    {
+      "id": "yes-5",
+      "application": "rq-65",
+      "version": 1,
+      "check": "vp-3",
+      "destination": "远程私信",
+      "given_at": "2031-06-08T09:56:00+08:00"
+    },
+    {
+      "id": "yes-6",
+      "application": "rq-72",
+      "version": 1,
+      "check": "vp-1",
+      "destination": "私密窗口",
+      "given_at": "2031-06-08T13:10:00+08:00"
+    }
+  ],
+  "delivery_facts": [
+    {
+      "id": "del-1",
+      "application": "rq-64",
+      "document": "doc-21",
+      "accepted_at": "2031-06-08T10:30:00+08:00",
+      "committed_at": "2031-06-08T10:40:00+08:00",
+      "received_at": "2031-06-08T13:40:00+08:00"
+    },
+    {
+      "id": "del-2",
+      "application": "rq-65",
+      "document": "doc-22",
+      "accepted_at": "2031-06-08T13:25:00+08:00",
+      "committed_at": null,
+      "received_at": "2031-06-08T13:30:00+08:00"
+    }
+  ]
+}

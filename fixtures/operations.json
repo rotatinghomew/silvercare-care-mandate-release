@@ -1,0 +1,21 @@
+{
+  "claim-document": {
+    "fields": [
+      "application",
+      "document",
+      "destination",
+      "representative"
+    ],
+    "lost_replies": [
+      "claim-rq-65"
+    ]
+  },
+  "hold-document": {
+    "fields": [
+      "application",
+      "document",
+      "reason"
+    ],
+    "lost_replies": []
+  }
+}
